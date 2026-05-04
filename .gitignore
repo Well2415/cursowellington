@@ -1,0 +1,8 @@
+# Arquivos de log e sistema
+.gemini/
+implementation_plan.md
+task.md
+walkthrough.md
+node_modules/
+.DS_Store
+Thumbs.db

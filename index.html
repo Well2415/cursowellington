@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz de Computação Básica - Desafio Digital</title>
+    <meta name="description" content="Teste seus conhecimentos básicos de informática e internet neste quiz interativo.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <main class="container">
+        <header class="header">
+            <h1>Desafio de Computação Básica</h1>
+            <p>Teste seus conhecimentos sobre o mundo digital e atalhos essenciais.</p>
+        </header>
+
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+            <span class="progress-text">Progresso: <span id="progress-percent">0</span>%</span>
+        </div>
+
+        <form id="quiz-form">
+            <div id="questions-container">
+                <!-- As perguntas serão inseridas aqui via JS para manter o HTML limpo ou inseridas diretamente -->
+            </div>
+
+            <div class="actions">
+                <button type="submit" id="submit-btn">Finalizar Quiz</button>
+            </div>
+        </form>
+
+        <section id="result-container" class="hidden">
+            <div class="result-card">
+                <span id="result-icon" class="result-icon"></span>
+                <h2 id="result-title">Resultado</h2>
+                <div class="score-display">
+                    <span id="score-value">0</span>/15
+                </div>
+                <p id="result-message"></p>
+                <div id="feedback-details"></div>
+                <button type="button" id="restart-btn">Tentar Novamente</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
